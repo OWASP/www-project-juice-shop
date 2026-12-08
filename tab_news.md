@@ -66,6 +66,7 @@ tags: juiceshop
 [![GitHub release](https://img.shields.io/github/release/juice-shop/multi-juicer.svg)](https://github.com/juice-shop/juice-shop-ctf/releases/latest)
 
 <!-- next:multi-juicer -->
+* 2026-12-08T17:13:51Z: multi-juicer [`v10.5.0`](https://github.com/juice-shop/multi-juicer/releases/tag/v10.5.0)
 * 2026-12-08T16:41:59Z: multi-juicer [`v10.5.0`](https://github.com/juice-shop/multi-juicer/releases/tag/v10.5.0)
 * 2026-10-20T18:12:23Z: multi-juicer [`v10.4.0`](https://github.com/juice-shop/multi-juicer/releases/tag/v10.4.0)
 * 2026-09-01T14:37:26Z: multi-juicer [`v10.3.1`](https://github.com/juice-shop/multi-juicer/releases/tag/v10.3.1)
